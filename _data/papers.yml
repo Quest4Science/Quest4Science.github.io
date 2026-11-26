@@ -1,0 +1,67 @@
+- title: "Elastic-WAM: Adaptive Spatiotemporal Imagination for Efficient Robot Control"
+  authors: Haitian Li*, Tianfu Li*, Xuxi Zhao, Zizheng Liu, Yangcheng Yu, Yiwen Hou, Zeyu Xiao, Mutian Xu, Ziqian Yang, Haonan Chen, Lin Shao
+  year: 2026
+  venue: arXiv
+  paper: https://arxiv.org/abs/2611.14257
+  project: /Elastic-WAM/
+  image: /Elastic-WAM/assets/tea-elastic-external-poster.jpg
+  alt: Robot arms positioned above a teapot during the tea preparation experiment.
+
+- title: "ObjectWorld: Scaling Object-Centric World Models with A Large-Scale 3D Full-Object Flow Dataset"
+  authors: Haonan Chen, Sicheng Isabella Lu, Haitian Li, Jiajin Wu, Hexiang Wei, Jiawei Zhang, Xin Fei, Yiwen Hou, Chenrui Tie, Chongkai Gao, Sheng Wang, Lin Shao
+  year: 2026
+  venue: arXiv
+  paper: https://arxiv.org/abs/2611.11085
+  project: https://nus-lins-lab.github.io/ObjectWorld/
+  image: /images/paper/objectworld.webp
+  alt: Front and side views of color-coded trajectories across a moving ladle.
+
+- title: "EgoActionBench: Benchmarking Dense Action Captioning for Egocentric Human Videos"
+  authors: Yujiao Shen, Jiahe Song, Haitian Li, Jingkang Yang, Ziwei Liu
+  year: 2026
+  venue: arXiv
+  paper: https://arxiv.org/abs/2611.03646
+  project: https://egoaction-bench.github.io/
+  dataset: https://huggingface.co/datasets/play0718/EgoActionBench
+  image: /images/paper/egoactionbench.webp
+  alt: First-person view of two hands cutting a pumpkin on a kitchen counter.
+
+- title: "SLIP-VLA: Single-Step Latent Imagination for Policy Learning in Vision-Language-Action Models"
+  authors: Tianfu Li*, Haoxuan Xu*, Wenbo Chen*, Haitian Li, Changchuan Yang, Xinhu Zheng, Jun Ma, Yuan Liu, Lujia Wang, Haoang Li
+  year: 2026
+  venue: arXiv
+  paper: https://arxiv.org/abs/2609.33575
+  project: https://haoxuanxu1024.github.io/SLIP_VLA/
+  image: /images/paper/slip-vla.webp
+  alt: A robot gripper lifts an ear of corn over a pot.
+
+- title: "PhysX-Omni: Unified Simulation-Ready Physical 3D Generation for Rigid, Deformable, and Articulated Objects"
+  authors: Ziang Cao, Yinghao Liu, Haitian Li, Runmao Yao, Fangzhou Hong, Zhaoxi Chen, Liang Pan, Ziwei Liu
+  year: 2026
+  venue: arXiv
+  paper: https://arxiv.org/abs/2605.21572
+  project: https://physx-omni.github.io/
+  code: https://github.com/ziangcao0312/PhysX-Omni
+  dataset: https://huggingface.co/datasets/ACERobotics/PhysXVerse
+  image: /images/paper/physx-omni.webp
+  alt: Two views of an articulated yellow excavator generated for physics simulation.
+
+- title: "MonoArt: Progressive Structural Reasoning for Monocular Articulated 3D Reconstruction"
+  authors: Haitian Li*, Haozhe Xie*, Junxiang Xu, Beichen Wen, Fangzhou Hong, Ziwei Liu
+  year: 2026
+  venue: ECCV
+  paper: https://arxiv.org/abs/2603.19231
+  project: /MonoArt/
+  code: https://github.com/Quest4Science/MonoArt
+  image: /images/paper/monoart-application.webp
+  alt: A simulated robot manipulates the lid of a reconstructed laptop.
+
+- title: "Trans-Adapter: A Plug-and-Play Framework for Transparent Image Inpainting"
+  authors: Yuekun Dai, Haitian Li, Shangchen Zhou, Chen Change Loy
+  year: 2025
+  venue: ICCV
+  paper: https://arxiv.org/abs/2508.01098
+  project: https://ykdai.github.io/projects/trans-adapter
+  code: https://github.com/ykdai/trans-adapter
+  image: /images/paper/trans-adapter.webp
+  alt: A rooster with an inpainted red comb against a transparent background.

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include base_path %}
+  {% include seo.html %}
+  <link rel="icon" type="image/webp" href="{{ '/images/me.webp' | relative_url }}">
+  <link rel="alternate" type="application/atom+xml" title="Feed" href="{{ '/feed.xml' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/visitor-stats.css' | relative_url }}">
+  <script defer src="{{ '/assets/js/visitor-stats.js' | relative_url }}"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar wrap">
+    <a class="identity" href="{{ '/' | relative_url }}"><img src="{{ '/images/me.webp' | relative_url }}" width="36" height="36" alt="">Haitian Li</a>
+    <nav aria-label="Main navigation">
+      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>About</a>
+      <a href="{{ '/publications/' | relative_url }}"{% if page.url == '/publications/' %} aria-current="page"{% endif %}>Publications</a>
+    </nav>
+  </header>
+  <main id="main" class="wrap">{{ content }}</main>
+  <footer class="wrap site-foot">
+    <div class="foot-links"><span>© {{ site.time | date: '%Y' }} Haitian Li</span><a href="{{ '/sitemap/' | relative_url }}">Sitemap</a><a href="{{ '/feed.xml' | relative_url }}">RSS</a></div>
+    <div data-visitor-stats="{% if page.url == '/' %}overview{% else %}page{% endif %}"></div>
+  </footer>
+  {% include analytics.html %}
+</body>
+</html>

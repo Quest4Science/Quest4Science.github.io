@@ -1,0 +1,20 @@
+{% for item in site.data.papers %}
+  {% assign project = item.project %}
+  {% unless project contains '://' %}{% assign project = project | relative_url %}{% endunless %}
+  <article class="paper" id="{{ item.title | split: ':' | first | slugify }}">
+    <a class="thumbnail" href="{{ project }}" aria-label="{{ item.title | split: ':' | first }} project">
+      <img src="{{ item.image | relative_url }}" alt="{{ item.alt | escape }}" width="320" height="180" loading="lazy">
+    </a>
+    <div class="paper-body">
+      <p class="paper-meta"><span>{{ item.venue }}</span><span class="meta-line"></span>{{ item.year }}</p>
+      <h3><a href="{{ item.paper }}">{{ item.title | escape }}</a></h3>
+      <p class="authors">{% assign authors = item.authors | split: ', ' %}{% for author in authors %}{% assign name = author | remove: '*' %}{% if name == site.name %}<strong>{{ name }}</strong>{% else %}{{ name }}{% endif %}{% if author contains '*' %}<sup title="Equal contribution">*</sup>{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+      <div class="resources">
+        <a href="{{ item.paper }}">Paper</a><a href="{{ project }}">Project</a>
+        {% if item.code %}<a href="{{ item.code }}">Code</a>{% endif %}
+        {% if item.dataset %}<a href="{{ item.dataset }}">Dataset</a>{% endif %}
+      </div>
+    </div>
+  </article>
+{% endfor %}
+<p class="paper-note">* Equal contribution</p>
