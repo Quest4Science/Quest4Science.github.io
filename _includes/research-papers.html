@@ -2,8 +2,12 @@
   {% assign project = item.project %}
   {% unless project contains '://' %}{% assign project = project | relative_url %}{% endunless %}
   <article class="paper" id="{{ item.title | split: ':' | first | slugify }}">
-    <a class="thumbnail" href="{{ project }}" aria-label="{{ item.title | split: ':' | first }} project">
+    <a class="thumbnail{% if item.full_image %} thumbnail--full{% endif %}" href="{{ project }}" aria-label="{{ item.title | split: ':' | first }} project">
+      {% if item.video %}
+      <video src="{{ item.video | relative_url }}" poster="{{ item.image | relative_url }}" autoplay loop muted playsinline preload="metadata" aria-label="{{ item.alt | escape }}"></video>
+      {% else %}
       <img src="{{ item.image | relative_url }}" alt="{{ item.alt | escape }}" width="320" height="180" loading="lazy">
+      {% endif %}
     </a>
     <div class="paper-body">
       <p class="paper-meta"><span>{{ item.venue }}</span><span class="meta-line"></span>{{ item.year }}</p>

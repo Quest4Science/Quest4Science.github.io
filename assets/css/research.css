@@ -68,6 +68,7 @@ h1, h2 { font-family: var(--display); font-weight: 400; }
 .paper { display: grid; grid-template-columns: clamp(190px,23%,260px) 1fr; gap: clamp(24px,3.4vw,52px); align-items: center; padding: 26px 0; border-bottom: 1px solid var(--rule); }
 .thumbnail { display: block; overflow: hidden; border-radius: 4px; background: #e6e7df; }
 .thumbnail img { width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; }
+.thumbnail video, .thumbnail--full img { display: block; width: 100%; height: auto; aspect-ratio: auto; }
 .paper-meta { display: flex; align-items: center; gap: 9px; color: var(--muted); }
 .paper-meta span:first-child { color: var(--orange); }
 .meta-line { height: 1px; width: 17px; background: #a6aa9e; }
@@ -103,6 +104,6 @@ sup { vertical-align: super; line-height: 0; }
   .section-head > a { font-size: 12px; }
   .index { padding-top: 20px; }
   .paper { grid-template-columns: 1fr; gap: 15px; padding: 22px 0; }
-  .thumbnail img { aspect-ratio: 1.95; }
+  .thumbnail:not(.thumbnail--full) img { aspect-ratio: 1.95; }
   .resources a { padding-block: 6px; }
 }
