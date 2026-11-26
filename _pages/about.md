@@ -11,8 +11,8 @@ redirect_from:
 <section class="intro" aria-labelledby="about-me">
   <div class="bio">
     <p class="kicker"><span class="dot"></span>MMLab · Nanyang Technological University</p>
-    <h1 id="about-me">Haitian Li <span lang="zh">李海天</span></h1>
-    <p class="interests">Computer vision, 3D reconstruction<br>and embodied AI.</p>
+    <h1 id="about-me">Haitian Li</h1>
+    <p class="interests">Computer vision, 3D reconstruction and embodied AI.</p>
     <p class="bio-detail">I’m a master’s student in Artificial Intelligence at NTU, Singapore, advised by <a href="https://www.infinitescript.com/about/">Haozhe Xie</a> and <a href="https://liuziwei7.github.io/">Ziwei Liu</a>. I earned my bachelor’s degree at Wuhan University.</p>
     <div class="contact-links"><a class="primary" href="{{ site.author.googlescholar | escape }}">Google Scholar <span aria-hidden="true">↗</span></a><a href="mailto:{{ site.author.email }}">Email me <span aria-hidden="true">↗</span></a></div>
   </div>
