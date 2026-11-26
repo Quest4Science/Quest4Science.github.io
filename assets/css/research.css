@@ -42,12 +42,15 @@ nav [aria-current] { text-decoration: underline; text-decoration-color: var(--or
 h1, h2, h3, p { margin: 0; }
 h1, h2 { font-weight: 620; }
 .bio-heading h1 { font-size: clamp(48px, 5.4vw, 76px); line-height: 1.05; letter-spacing: -.045em; }
+.research-focus { margin-top: 16px; color: var(--muted); font-size: 17px; line-height: 1.5; }
+.research-focus strong { color: var(--orange); font-size: clamp(23px, 2.1vw, 30px); line-height: 1.25; font-weight: 620; letter-spacing: -.025em; }
 .bio-detail { max-width: 51ch; color: var(--muted); font-size: 15px; line-height: 1.75; }
 .bio-detail + .bio-detail { margin-top: 12px; }
 .bio-detail a, .paper-note a { text-decoration: underline; text-decoration-color: #a5a89c; text-underline-offset: 3px; }
 .contact-links, .resources { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
 .contact-links { margin-top: 24px; font-size: 14px; font-weight: 570; }
 .contact-links a { padding-block: 9px; }
+.email-link { text-decoration: underline; text-underline-offset: 4px; }
 .contact-links .primary { display: inline-flex; gap: 17px; padding: 10px 17px; border-radius: 4px; background: var(--ink); color: white; }
 .contact-links .primary:hover { background: #773c24; }
 .feature { grid-area: figure; display: block; align-self: center; overflow: hidden; border: 1px solid var(--rule); border-radius: 8px; background: white; }

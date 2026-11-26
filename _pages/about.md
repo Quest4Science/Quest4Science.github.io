@@ -12,6 +12,7 @@ redirect_from:
   <div class="bio-heading">
     <p class="kicker"><span class="dot"></span>MMLab · Nanyang Technological University</p>
     <h1 id="about-me">Haitian Li</h1>
+    <p class="research-focus">Computer vision &amp; 3D<br><strong>Embodied AI</strong></p>
   </div>
   <a class="feature" href="{{ '/MonoArt/' | relative_url }}" aria-label="View the MonoArt project, ECCV 2026">
     <video width="960" height="720" poster="{{ '/images/paper/monoart-cover.jpg' | relative_url }}" autoplay loop muted playsinline aria-label="Articulated object reconstructions from MonoArt and three baseline methods">
@@ -26,7 +27,7 @@ redirect_from:
   <div class="bio-body">
     <p class="bio-detail">I am Haitian Li, a Master's student in Artificial Intelligence (MSAI) at Nanyang Technological University (NTU), at MMLab@NTU, under the supervision of Research Fellow <a href="https://www.infinitescript.com/about/">Haozhe Xie</a> and Prof. <a href="https://liuziwei7.github.io/">Ziwei Liu</a>. Previously, I obtained my Bachelor's degree from Wuhan University.</p>
     <p class="bio-detail">My research focuses on computer vision, especially 3D vision, and more recently on embodied AI. I am motivated by the potential of AI to enhance productivity and make a positive impact on the world.</p>
-    <div class="contact-links"><a class="primary" href="{{ site.author.googlescholar | escape }}">Google Scholar <span aria-hidden="true">↗</span></a><a href="mailto:{{ site.author.email }}">Email me <span aria-hidden="true">↗</span></a></div>
+    <div class="contact-links"><a class="primary" href="{{ site.author.googlescholar | escape }}">Google Scholar <span aria-hidden="true">↗</span></a><a class="email-link" href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></div>
   </div>
 </section>
 <section id="publications" aria-labelledby="pub-heading">
