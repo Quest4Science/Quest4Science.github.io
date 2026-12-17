@@ -30,8 +30,9 @@
   paper: https://arxiv.org/abs/2611.03646
   project: https://egoaction-bench.github.io/
   dataset: https://huggingface.co/datasets/play0718/EgoActionBench
-  image: /images/paper/egoactionbench.webp
-  alt: First-person view of two hands cutting a pumpkin on a kitchen counter.
+  image: /images/paper/egoactionbench-teaser.webp
+  full_image: true
+  alt: Per-hand action labels and a timeline show how both hands work together to cut a pumpkin.
 
 - title: "PhysX-Omni: Unified Simulation-Ready Physical 3D Generation for Rigid, Deformable, and Articulated Objects"
   authors: Ziang Cao, Yinghao Liu, Haitian Li, Runmao Yao, Fangzhou Hong, Zhaoxi Chen, Liang Pan, Ziwei Liu
@@ -51,8 +52,9 @@
   venue: arXiv
   paper: https://arxiv.org/abs/2611.14257
   project: /Elastic-WAM/
-  image: /Elastic-WAM/assets/tea-elastic-external-poster.jpg
-  alt: Robot arms positioned above a teapot during the tea preparation experiment.
+  image: /images/paper/elastic-wam-teaser.webp
+  full_image: true
+  alt: Elastic-WAM refinement field showing when, how far, and where to refine predictions, above a robot preparing tea.
 
 - title: "ObjectWorld: Scaling Object-Centric World Models with A Large-Scale 3D Full-Object Flow Dataset"
   authors: Haonan Chen, Sicheng Isabella Lu, Haitian Li, Jiajin Wu, Hexiang Wei, Jiawei Zhang, Xin Fei, Yiwen Hou, Chenrui Tie, Chongkai Gao, Sheng Wang, Lin Shao
@@ -60,8 +62,9 @@
   venue: arXiv
   paper: https://arxiv.org/abs/2611.11085
   project: https://nus-lins-lab.github.io/ObjectWorld/
-  image: /images/paper/objectworld.webp
-  alt: Front and side views of color-coded trajectories across a moving ladle.
+  image: /images/paper/objectworld-teaser.webp
+  full_image: true
+  alt: ObjectWorld source videos, 3D object trajectories, dataset breakdown, and a robot placing a banana in a bowl.
 
 - title: "SLIP-VLA: Single-Step Latent Imagination for Policy Learning in Vision-Language-Action Models"
   authors: Tianfu Li*, Haoxuan Xu*, Wenbo Chen*, Haitian Li, Changchuan Yang, Xinhu Zheng, Jun Ma, Yuan Liu, Lujia Wang, Haoang Li
@@ -69,5 +72,6 @@
   venue: arXiv
   paper: https://arxiv.org/abs/2609.33575
   project: https://haoxuanxu1024.github.io/SLIP_VLA/
-  image: /images/paper/slip-vla.webp
-  alt: A robot gripper lifts an ear of corn over a pot.
+  image: /images/paper/slip-vla-teaser.webp
+  full_image: true
+  alt: SLIP-VLA model architecture and a sequence of robot actions for a long-horizon kitchen task.
