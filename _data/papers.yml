@@ -20,6 +20,16 @@
   image: /images/paper/trans-adapter.webp
   alt: A rooster with an inpainted red comb against a transparent background.
 
+- title: "EgoActionBench: Benchmarking Dense Action Captioning for Egocentric Human Videos"
+  authors: Yujiao Shen, Jiahe Song, Haitian Li, Jingkang Yang, Ziwei Liu
+  year: 2027
+  venue: ICLR
+  paper: https://arxiv.org/abs/2611.03646
+  project: https://egoaction-bench.github.io/
+  dataset: https://huggingface.co/datasets/play0718/EgoActionBench
+  image: /images/paper/egoactionbench.webp
+  alt: First-person view of two hands cutting a pumpkin on a kitchen counter.
+
 - title: "PhysX-Omni: Unified Simulation-Ready Physical 3D Generation for Rigid, Deformable, and Articulated Objects"
   authors: Ziang Cao, Yinghao Liu, Haitian Li, Runmao Yao, Fangzhou Hong, Zhaoxi Chen, Liang Pan, Ziwei Liu
   year: 2026
@@ -31,16 +41,6 @@
   image: /images/paper/teaserPhysx.webp
   full_image: true
   alt: Overview of PhysX-Omni physical asset generation and simulation results.
-
-- title: "EgoActionBench: Benchmarking Dense Action Captioning for Egocentric Human Videos"
-  authors: Yujiao Shen, Jiahe Song, Haitian Li, Jingkang Yang, Ziwei Liu
-  year: 2026
-  venue: arXiv
-  paper: https://arxiv.org/abs/2611.03646
-  project: https://egoaction-bench.github.io/
-  dataset: https://huggingface.co/datasets/play0718/EgoActionBench
-  image: /images/paper/egoactionbench.webp
-  alt: First-person view of two hands cutting a pumpkin on a kitchen counter.
 
 - title: "Elastic-WAM: Adaptive Spatiotemporal Imagination for Efficient Robot Control"
   authors: Haitian Li*, Tianfu Li*, Xuxi Zhao, Zizheng Liu, Yangcheng Yu, Yiwen Hou, Zeyu Xiao, Mutian Xu, Ziqian Yang, Haonan Chen, Lin Shao
