@@ -2,6 +2,7 @@
   authors: Haitian Li*, Haozhe Xie*, Junxiang Xu, Beichen Wen, Fangzhou Hong, Ziwei Liu
   year: 2026
   venue: ECCV
+  accepted: true
   paper: https://arxiv.org/abs/2603.19231
   project: /MonoArt/
   code: https://github.com/Quest4Science/MonoArt
@@ -13,6 +14,7 @@
   authors: Yuekun Dai, Haitian Li, Shangchen Zhou, Chen Change Loy
   year: 2025
   venue: ICCV
+  accepted: true
   paper: https://arxiv.org/abs/2508.01098
   project: https://ykdai.github.io/projects/trans-adapter
   code: https://github.com/ykdai/trans-adapter
@@ -24,6 +26,7 @@
   authors: Yujiao Shen, Jiahe Song, Haitian Li, Jingkang Yang, Ziwei Liu
   year: 2027
   venue: ICLR
+  accepted: true
   paper: https://arxiv.org/abs/2611.03646
   project: https://egoaction-bench.github.io/
   dataset: https://huggingface.co/datasets/play0718/EgoActionBench

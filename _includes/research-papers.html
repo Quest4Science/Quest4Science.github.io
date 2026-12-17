@@ -10,7 +10,7 @@
       {% endif %}
     </a>
     <div class="paper-body">
-      <p class="paper-meta"><span>{{ item.venue }}</span><span class="meta-line"></span>{{ item.year }}</p>
+      <p class="paper-meta{% if item.accepted %} paper-meta--accepted{% endif %}">{{ item.venue }} {{ item.year }}</p>
       <h3><a href="{{ item.paper }}">{{ item.title | escape }}</a></h3>
       <p class="authors">{% assign authors = item.authors | split: ', ' %}{% for author in authors %}{% assign name = author | remove: '*' %}{% if name == site.name %}<strong>{{ name }}</strong>{% else %}{{ name }}{% endif %}{% if author contains '*' %}<sup title="Equal contribution">*</sup>{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
       <div class="resources">
